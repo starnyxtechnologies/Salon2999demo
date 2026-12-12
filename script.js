@@ -26,8 +26,7 @@
       Object.entries(extras).forEach(([key,val]) => { if(val) lines.push(`${key}: ${val}`); });
     }
     lines.push('Please share available slots and pricing.');
-    return lines.join('
-');
+    return lines.join('\n');
   }
 
   document.querySelectorAll('[data-wa-service]').forEach(btn => {
@@ -36,11 +35,7 @@
       const service = this.getAttribute('data-wa-service');
       const text = buildWhatsAppText(service);
       if(!cfg.whatsappNumber){
-        alert('Add the real WhatsApp number in config.js to activate this enquiry.
-
-Preview message:
-
-' + text);
+        alert('Add the real WhatsApp number in config.js to activate this enquiry.\n\nPreview message:\n\n' + text);
         return;
       }
       const url = `https://wa.me/${cfg.whatsappNumber}?text=${encodeURIComponent(text)}`;
@@ -64,11 +59,7 @@ Preview message:
       };
       const text = buildWhatsAppText(fd.get('service') || 'an appointment', extras);
       if(!cfg.whatsappNumber){
-        alert('Demo mode: add a real WhatsApp number in config.js to send the enquiry.
-
-Preview message:
-
-' + text);
+        alert('Demo mode: add a real WhatsApp number in config.js to send the enquiry.\n\nPreview message:\n\n' + text);
         return;
       }
       const url = `https://wa.me/${cfg.whatsappNumber}?text=${encodeURIComponent(text)}`;
@@ -85,10 +76,11 @@ Preview message:
   }
 
   // Reveal on scroll
+  if ('IntersectionObserver' in window && !window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
   const io = new IntersectionObserver((entries)=>{
     entries.forEach(entry=>{ if(entry.isIntersecting) entry.target.classList.add('revealed'); });
-  },{threshold:0.16});
-  document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
+  },{threshold:0});
+  document.querySelectorAll('.reveal').forEach(el=>{io.observe(el);el.classList.add('motion-ready');});
 
   // Counters
   document.querySelectorAll('[data-count-to]').forEach(el=>{
@@ -110,6 +102,8 @@ Preview message:
     }, {threshold: 0.5});
     observer.observe(el);
   });
+
+  }
 
   // Service filters
   const filterGroups = document.querySelectorAll('[data-filter-group]');
