@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Contact & Appointment — Auréa Beauty Studio Premium Demo</title>
+  <meta name="description" content="Appointment and contact page for the StarnyX ₹2,999 premium landing page demo.">
+  <meta property="og:title" content="Contact & Appointment — Auréa Beauty Studio Premium Demo">
+  <meta property="og:description" content="Appointment and contact page for the StarnyX ₹2,999 premium landing page demo.">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="assets/hero.svg">
+  <meta name="theme-color" content="#b06a73">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="page-shell">
+  <div class="bg-orb"></div><div class="bg-orb-2"></div>
+  <header class="site-header">
+    <div class="container nav">
+      <a class="brand" href="index.html"><img src="assets/favicon.svg" alt="Auréa logo"><span data-studio-name>Auréa Beauty Studio</span></a>
+      <button class="nav-toggle" aria-label="Toggle menu">☰</button>
+      <nav class="nav-menu">
+        <a  href="index.html">Home</a>
+        <a  href="services.html">Services</a>
+        <a  href="gallery.html">Gallery</a>
+        <a  href="bridal.html">Bridal</a>
+        <a class="active" href="contact.html">Contact</a>
+      </nav>
+      <div class="nav-cta">
+        <a class="button-outline" data-phone-link href="#">Call Studio</a>
+        <a class="button" href="contact.html#appointment">Book Consultation</a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-intro" id="appointment">
+      <div class="container reveal">
+        <div class="kicker">Contact</div>
+        <h1 class="display-title">Ready for a premium consultation flow.</h1>
+        <p class="lede">The appointment page keeps the user focused: one clear form, business details and helpful answers to common questions.</p>
+      </div>
+    </section>
+    <section class="section-lg">
+      <div class="container contact-grid">
+        <div class="form-wrap panel reveal">
+          <h2 class="display-title" style="font-size:2.1rem">Book your consultation</h2>
+          <p class="lede">In demo mode, the form builds a WhatsApp enquiry. Add the real number in <code>config.js</code> to activate it.</p>
+          <form data-appointment-form>
+            <div class="field"><label>Name</label><input name="name" required placeholder="Your full name"></div>
+            <div class="field"><label>Phone</label><input name="phone" placeholder="Your phone number"></div>
+            <div class="field"><label>Service</label><select name="service"><option>Bridal Signature Makeup</option><option>Pre-Bridal Skin Ritual</option><option>Soft Glam Party Makeup</option><option>Hydra Glow Facial</option><option>Silk Hair Spa</option><option>Rose Quartz Manicure</option></select></div>
+            <div class="field"><label>Occasion</label><input name="occasion" placeholder="Wedding / Party / Shoot / Regular visit"></div>
+            <div class="field"><label>Preferred Date</label><input type="date" name="date"></div>
+            <div class="field"><label>Preferred Time</label><input type="time" name="time"></div>
+            <div class="field"><label>Message</label><textarea name="message" placeholder="Share any preferences, event timing or skin/hair notes"></textarea></div>
+            <button class="button" type="submit">Send WhatsApp Enquiry</button>
+          </form>
+        </div>
+        <div class="reveal">
+          <div class="contact-card panel" style="margin-bottom:20px">
+            <h3>Visit the studio</h3>
+            <ul class="inline-list">
+              <li><span>Address</span><span><span data-address-line1></span><br><span data-address-line2></span></span></li>
+              <li><span>Hours</span><span data-open-hours></span></li>
+              <li><span>Email</span><a data-email href="mailto:hello@example.com">hello@example.com</a></li>
+            </ul>
+            <div class="stack-actions">
+              <a class="button-soft" data-map-link href="#">Open Maps</a>
+              <a class="button-soft" data-phone-link href="#">Call</a>
+              <a class="button-soft" data-instagram-link href="#">Instagram</a>
+            </div>
+          </div>
+          <div class="faq-grid">
+            <div class="faq-item panel reveal"><h4>Does this website need hosting or a backend?</h4><p>No backend is required. It is a static demo designed for GitHub Pages or any similar static host.</p></div>
+            <div class="faq-item panel reveal"><h4>Are these real customer photos?</h4><p>No. All visuals are original bundled illustrations made for the demo so the preview looks complete.</p></div>
+            <div class="faq-item panel reveal"><h4>Can StarnyX customize this for a real client?</h4><p>Yes. Replace the name, contact data, copy, prices and artwork with real client-approved details.</p></div>
+            <div class="faq-item panel reveal"><h4>Does the form auto-book appointments?</h4><p>No. It only prepares a user-initiated WhatsApp enquiry. There is no automatic booking confirmation.</p></div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div>
+        <strong data-studio-name>Auréa Beauty Studio</strong><br>
+        <span>Demo brand for StarnyX ₹2,999 premium landing page package.</span>
+      </div>
+      <div>
+        <a data-instagram-link href="#">Instagram</a> ·
+        <a data-phone-link href="#">Call</a> ·
+        <a data-map-link href="#">Maps</a>
+      </div>
+    </div>
+  </footer>
+</div>
+<script src="config.js"></script>
+<script src="script.js"></script>
+</body>
+</html>

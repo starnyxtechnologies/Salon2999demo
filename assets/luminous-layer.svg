@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1000">
+    <rect width="800" height="1000" rx="38" fill="#fff6ef"/>
+    <rect x="32" y="32" width="736" height="936" rx="32" fill="#fffdfb" stroke="#ead8ce"/>
+    <circle cx="156" cy="115" r="74" fill="#f3d7d0" opacity="0.95"/>
+    <circle cx="680" cy="180" r="54" fill="#f7ebdf"/>
+    <circle cx="640" cy="840" r="66" fill="#f7ebdf"/>
+    <g transform="translate(180 190)">
+      <ellipse cx="210" cy="208" rx="150" ry="188" fill="#f5d9ca"/>
+      <path d="M120 160c50-122 177-136 240 12-15 112-80 169-125 190-64-8-120-64-139-148 7-18 14-36 24-54z" fill="#7c5346"/>
+      <path d="M111 205c31-34 64-49 104-49 42 0 78 15 112 49" fill="none" stroke="#6e4a47" stroke-width="5" stroke-linecap="round"/>
+      <circle cx="170" cy="220" r="7" fill="#513635"/>
+      <circle cx="250" cy="220" r="7" fill="#513635"/>
+      <path d="M194 262c12 8 25 8 37 0" fill="none" stroke="#9c6662" stroke-width="4" stroke-linecap="round"/>
+      <path d="M138 360c40 18 121 18 160 0v174H138z" fill="#fff7f2"/>
+      <path d="M95 386c50-30 108-47 123-46 30 0 78 18 120 46l-14 221H109z" fill="#d6a895" opacity="0.95"/>
+      <path d="M77 616c46-44 123-74 154-74 45 0 131 31 168 74" fill="none" stroke="#e7d2c5" stroke-width="18" stroke-linecap="round"/>
+      <circle cx="372" cy="84" r="34" fill="#fff9f3" stroke="#ead8ce"/>
+      <path d="M357 84h30M372 69v30" stroke="#c59a57" stroke-width="4" stroke-linecap="round"/>
+    </g>
+    <text x="70" y="900" font-family="Georgia, serif" font-size="44" fill="#2b1e1a">Luminous Layers</text>
+    <text x="70" y="944" font-family="Arial, sans-serif" font-size="24" fill="#705a54">Hair Styling</text>
+    </svg>

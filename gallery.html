@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Gallery — Auréa Beauty Studio Premium Demo</title>
+  <meta name="description" content="30 original lookbook visuals with category filters and a lightbox viewer.">
+  <meta property="og:title" content="Gallery — Auréa Beauty Studio Premium Demo">
+  <meta property="og:description" content="30 original lookbook visuals with category filters and a lightbox viewer.">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="assets/hero.svg">
+  <meta name="theme-color" content="#b06a73">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="page-shell">
+  <div class="bg-orb"></div><div class="bg-orb-2"></div>
+  <header class="site-header">
+    <div class="container nav">
+      <a class="brand" href="index.html"><img src="assets/favicon.svg" alt="Auréa logo"><span data-studio-name>Auréa Beauty Studio</span></a>
+      <button class="nav-toggle" aria-label="Toggle menu">☰</button>
+      <nav class="nav-menu">
+        <a  href="index.html">Home</a>
+        <a  href="services.html">Services</a>
+        <a class="active" href="gallery.html">Gallery</a>
+        <a  href="bridal.html">Bridal</a>
+        <a  href="contact.html">Contact</a>
+      </nav>
+      <div class="nav-cta">
+        <a class="button-outline" data-phone-link href="#">Call Studio</a>
+        <a class="button" href="contact.html#appointment">Book Consultation</a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-intro">
+      <div class="container reveal">
+        <div class="kicker">Gallery</div>
+        <h1 class="display-title">A polished lookbook for customer-facing demos.</h1>
+        <p class="lede">This page shows how the ₹2,999 plan can feel more editorial: large visuals, category filters and a keyboard-accessible lightbox presentation.</p>
+      </div>
+    </section>
+    <section class="section">
+      <div class="container">
+        <div class="filters reveal" data-filter-group data-target=".look-card">
+          <button class="filter-btn active" data-filter="all">All visuals</button>
+          <button class="filter-btn" data-filter="bridal">Bridal</button>
+          <button class="filter-btn" data-filter="skin">Skin</button>
+          <button class="filter-btn" data-filter="hair">Hair</button>
+          <button class="filter-btn" data-filter="makeup">Makeup</button>
+          <button class="filter-btn" data-filter="nails">Nails</button>
+          <button class="filter-btn" data-filter="interior">Studio Mood</button>
+        </div>
+      </div>
+    </section>
+    <section class="section-lg">
+      <div class="container gallery-grid">
+        <article class="card gallery-item reveal look-card" data-tags="bridal" data-lightbox-item data-lightbox-src="assets/bridal-radiance.svg" data-lightbox-caption="Bridal Radiance · Bridal Prep"><img src="assets/bridal-radiance.svg" alt="Bridal Radiance illustration"><div class="card-body"><span class="card-badge">Bridal</span><h4>Bridal Radiance</h4><p>Bridal Prep</p></div></article><article class="card gallery-item reveal look-card" data-tags="skin" data-lightbox-item data-lightbox-src="assets/silk-glow.svg" data-lightbox-caption="Silk Glow Facial · Skin Ritual"><img src="assets/silk-glow.svg" alt="Silk Glow Facial illustration"><div class="card-body"><span class="card-badge">Skin</span><h4>Silk Glow Facial</h4><p>Skin Ritual</p></div></article><article class="card gallery-item reveal look-card" data-tags="hair" data-lightbox-item data-lightbox-src="assets/velvet-hair.svg" data-lightbox-caption="Velvet Hair Spa · Hair Ritual"><img src="assets/velvet-hair.svg" alt="Velvet Hair Spa illustration"><div class="card-body"><span class="card-badge">Hair</span><h4>Velvet Hair Spa</h4><p>Hair Ritual</p></div></article><article class="card gallery-item reveal look-card" data-tags="makeup" data-lightbox-item data-lightbox-src="assets/soft-glam.svg" data-lightbox-caption="Soft Glam Makeup · Makeup Look"><img src="assets/soft-glam.svg" alt="Soft Glam Makeup illustration"><div class="card-body"><span class="card-badge">Makeup</span><h4>Soft Glam Makeup</h4><p>Makeup Look</p></div></article><article class="card gallery-item reveal look-card" data-tags="nails" data-lightbox-item data-lightbox-src="assets/rose-nails.svg" data-lightbox-caption="Rose Quartz Nails · Nail Studio"><img src="assets/rose-nails.svg" alt="Rose Quartz Nails illustration"><div class="card-body"><span class="card-badge">Nails</span><h4>Rose Quartz Nails</h4><p>Nail Studio</p></div></article><article class="card gallery-item reveal look-card" data-tags="interior" data-lightbox-item data-lightbox-src="assets/aura-brows.svg" data-lightbox-caption="Aura Brow Design · Brow Ritual"><img src="assets/aura-brows.svg" alt="Aura Brow Design illustration"><div class="card-body"><span class="card-badge">Interior</span><h4>Aura Brow Design</h4><p>Brow Ritual</p></div></article><article class="card gallery-item reveal look-card" data-tags="bridal" data-lightbox-item data-lightbox-src="assets/luminous-layer.svg" data-lightbox-caption="Luminous Layers · Hair Styling"><img src="assets/luminous-layer.svg" alt="Luminous Layers illustration"><div class="card-body"><span class="card-badge">Bridal</span><h4>Luminous Layers</h4><p>Hair Styling</p></div></article><article class="card gallery-item reveal look-card" data-tags="skin" data-lightbox-item data-lightbox-src="assets/golden-hour.svg" data-lightbox-caption="Golden Hour Look · Editorial"><img src="assets/golden-hour.svg" alt="Golden Hour Look illustration"><div class="card-body"><span class="card-badge">Skin</span><h4>Golden Hour Look</h4><p>Editorial</p></div></article><article class="card gallery-item reveal look-card" data-tags="hair" data-lightbox-item data-lightbox-src="assets/mirror-suite.svg" data-lightbox-caption="Mirror Suite · Studio View"><img src="assets/mirror-suite.svg" alt="Mirror Suite illustration"><div class="card-body"><span class="card-badge">Hair</span><h4>Mirror Suite</h4><p>Studio View</p></div></article><article class="card gallery-item reveal look-card" data-tags="makeup" data-lightbox-item data-lightbox-src="assets/calm-corner.svg" data-lightbox-caption="Calm Corner · Spa Detail"><img src="assets/calm-corner.svg" alt="Calm Corner illustration"><div class="card-body"><span class="card-badge">Makeup</span><h4>Calm Corner</h4><p>Spa Detail</p></div></article><article class="card gallery-item reveal look-card" data-tags="nails" data-lightbox-item data-lightbox-src="assets/skin-reset.svg" data-lightbox-caption="Skin Reset · Skincare"><img src="assets/skin-reset.svg" alt="Skin Reset illustration"><div class="card-body"><span class="card-badge">Nails</span><h4>Skin Reset</h4><p>Skincare</p></div></article><article class="card gallery-item reveal look-card" data-tags="interior" data-lightbox-item data-lightbox-src="assets/bridal-suite.svg" data-lightbox-caption="Bridal Suite · Prep Room"><img src="assets/bridal-suite.svg" alt="Bridal Suite illustration"><div class="card-body"><span class="card-badge">Interior</span><h4>Bridal Suite</h4><p>Prep Room</p></div></article><article class="card gallery-item reveal look-card" data-tags="bridal" data-lightbox-item data-lightbox-src="assets/glow-bar.svg" data-lightbox-caption="Glow Bar · Product Styling"><img src="assets/glow-bar.svg" alt="Glow Bar illustration"><div class="card-body"><span class="card-badge">Bridal</span><h4>Glow Bar</h4><p>Product Styling</p></div></article><article class="card gallery-item reveal look-card" data-tags="skin" data-lightbox-item data-lightbox-src="assets/cream-waves.svg" data-lightbox-caption="Cream Waves · Hair Finish"><img src="assets/cream-waves.svg" alt="Cream Waves illustration"><div class="card-body"><span class="card-badge">Skin</span><h4>Cream Waves</h4><p>Hair Finish</p></div></article><article class="card gallery-item reveal look-card" data-tags="hair" data-lightbox-item data-lightbox-src="assets/sculpt-facial.svg" data-lightbox-caption="Sculpt Facial · Advanced Care"><img src="assets/sculpt-facial.svg" alt="Sculpt Facial illustration"><div class="card-body"><span class="card-badge">Hair</span><h4>Sculpt Facial</h4><p>Advanced Care</p></div></article><article class="card gallery-item reveal look-card" data-tags="makeup" data-lightbox-item data-lightbox-src="assets/party-poise.svg" data-lightbox-caption="Party Poise · Occasion Look"><img src="assets/party-poise.svg" alt="Party Poise illustration"><div class="card-body"><span class="card-badge">Makeup</span><h4>Party Poise</h4><p>Occasion Look</p></div></article><article class="card gallery-item reveal look-card" data-tags="nails" data-lightbox-item data-lightbox-src="assets/nude-manicure.svg" data-lightbox-caption="Nude Manicure · Nail Care"><img src="assets/nude-manicure.svg" alt="Nude Manicure illustration"><div class="card-body"><span class="card-badge">Nails</span><h4>Nude Manicure</h4><p>Nail Care</p></div></article><article class="card gallery-item reveal look-card" data-tags="interior" data-lightbox-item data-lightbox-src="assets/spa-steam.svg" data-lightbox-caption="Spa Steam · Wellness"><img src="assets/spa-steam.svg" alt="Spa Steam illustration"><div class="card-body"><span class="card-badge">Interior</span><h4>Spa Steam</h4><p>Wellness</p></div></article><article class="card gallery-item reveal look-card" data-tags="bridal" data-lightbox-item data-lightbox-src="assets/editorial-smile.svg" data-lightbox-caption="Editorial Smile · Portrait"><img src="assets/editorial-smile.svg" alt="Editorial Smile illustration"><div class="card-body"><span class="card-badge">Bridal</span><h4>Editorial Smile</h4><p>Portrait</p></div></article><article class="card gallery-item reveal look-card" data-tags="skin" data-lightbox-item data-lightbox-src="assets/studio-arch.svg" data-lightbox-caption="Studio Arch · Interiors"><img src="assets/studio-arch.svg" alt="Studio Arch illustration"><div class="card-body"><span class="card-badge">Skin</span><h4>Studio Arch</h4><p>Interiors</p></div></article><article class="card gallery-item reveal look-card" data-tags="hair" data-lightbox-item data-lightbox-src="assets/gold-brush.svg" data-lightbox-caption="Gold Brush Set · Makeup Tools"><img src="assets/gold-brush.svg" alt="Gold Brush Set illustration"><div class="card-body"><span class="card-badge">Hair</span><h4>Gold Brush Set</h4><p>Makeup Tools</p></div></article><article class="card gallery-item reveal look-card" data-tags="makeup" data-lightbox-item data-lightbox-src="assets/veil-story.svg" data-lightbox-caption="Veil Story · Bridal Detail"><img src="assets/veil-story.svg" alt="Veil Story illustration"><div class="card-body"><span class="card-badge">Makeup</span><h4>Veil Story</h4><p>Bridal Detail</p></div></article><article class="card gallery-item reveal look-card" data-tags="nails" data-lightbox-item data-lightbox-src="assets/petal-gloss.svg" data-lightbox-caption="Petal Gloss · Lip Look"><img src="assets/petal-gloss.svg" alt="Petal Gloss illustration"><div class="card-body"><span class="card-badge">Nails</span><h4>Petal Gloss</h4><p>Lip Look</p></div></article><article class="card gallery-item reveal look-card" data-tags="interior" data-lightbox-item data-lightbox-src="assets/signature-chair.svg" data-lightbox-caption="Signature Chair · Styling Zone"><img src="assets/signature-chair.svg" alt="Signature Chair illustration"><div class="card-body"><span class="card-badge">Interior</span><h4>Signature Chair</h4><p>Styling Zone</p></div></article><article class="card gallery-item reveal look-card" data-tags="bridal" data-lightbox-item data-lightbox-src="assets/serenity-oil.svg" data-lightbox-caption="Serenity Oil Massage · Wellness"><img src="assets/serenity-oil.svg" alt="Serenity Oil Massage illustration"><div class="card-body"><span class="card-badge">Bridal</span><h4>Serenity Oil Massage</h4><p>Wellness</p></div></article><article class="card gallery-item reveal look-card" data-tags="skin" data-lightbox-item data-lightbox-src="assets/highlight-blend.svg" data-lightbox-caption="Highlight Blend · Makeup Detail"><img src="assets/highlight-blend.svg" alt="Highlight Blend illustration"><div class="card-body"><span class="card-badge">Skin</span><h4>Highlight Blend</h4><p>Makeup Detail</p></div></article><article class="card gallery-item reveal look-card" data-tags="hair" data-lightbox-item data-lightbox-src="assets/luxe-towels.svg" data-lightbox-caption="Luxe Towels · Care Detail"><img src="assets/luxe-towels.svg" alt="Luxe Towels illustration"><div class="card-body"><span class="card-badge">Hair</span><h4>Luxe Towels</h4><p>Care Detail</p></div></article><article class="card gallery-item reveal look-card" data-tags="makeup" data-lightbox-item data-lightbox-src="assets/frame-light.svg" data-lightbox-caption="Frame of Light · Editorial Set"><img src="assets/frame-light.svg" alt="Frame of Light illustration"><div class="card-body"><span class="card-badge">Makeup</span><h4>Frame of Light</h4><p>Editorial Set</p></div></article><article class="card gallery-item reveal look-card" data-tags="nails" data-lightbox-item data-lightbox-src="assets/glow-session.svg" data-lightbox-caption="Glow Session · Treatment Room"><img src="assets/glow-session.svg" alt="Glow Session illustration"><div class="card-body"><span class="card-badge">Nails</span><h4>Glow Session</h4><p>Treatment Room</p></div></article><article class="card gallery-item reveal look-card" data-tags="interior" data-lightbox-item data-lightbox-src="assets/rose-ribbon.svg" data-lightbox-caption="Rose Ribbon Finish · Style Detail"><img src="assets/rose-ribbon.svg" alt="Rose Ribbon Finish illustration"><div class="card-body"><span class="card-badge">Interior</span><h4>Rose Ribbon Finish</h4><p>Style Detail</p></div></article>
+      </div>
+    </section>
+  </main>
+  <div class="lightbox" aria-hidden="true">
+    <div class="lightbox-dialog">
+      <div class="lightbox-stage">
+        <img src="" alt="Expanded gallery image">
+        <div class="lightbox-actions">
+          <div style="display:flex;gap:8px"><button class="icon-btn" data-prev-lightbox aria-label="Previous">←</button><button class="icon-btn" data-next-lightbox aria-label="Next">→</button></div>
+          <div data-lightbox-caption class="small-note"></div>
+          <button class="icon-btn" data-close-lightbox aria-label="Close">✕</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div>
+        <strong data-studio-name>Auréa Beauty Studio</strong><br>
+        <span>Demo brand for StarnyX ₹2,999 premium landing page package.</span>
+      </div>
+      <div>
+        <a data-instagram-link href="#">Instagram</a> ·
+        <a data-phone-link href="#">Call</a> ·
+        <a data-map-link href="#">Maps</a>
+      </div>
+    </div>
+  </footer>
+</div>
+<script src="config.js"></script>
+<script src="script.js"></script>
+</body>
+</html>

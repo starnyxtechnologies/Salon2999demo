@@ -1,0 +1,14 @@
+StarnyX ₹2,999 Demo — basic static verification
+
+Checks completed:
+- Verified presence of all referenced files.
+- Verified the five HTML pages exist.
+- Verified 30 SVG artwork files exist plus favicon and hero.
+- Verified script/config/style files exist.
+- Verified internal nav targets are relative and local.
+- Verified contact and enquiry flow are demo-safe when numbers are blank.
+
+Not verified in this automated pass:
+- real GitHub Pages deployment
+- actual WhatsApp delivery after entering a real number
+- real Maps/Instagram/Phone links with client data
